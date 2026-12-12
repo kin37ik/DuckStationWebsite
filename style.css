@@ -1,0 +1,481 @@
+/* ============================================================
+   THEME SETTINGS
+   Each block overrides the CSS proterties to make it all work
+   Light theme is kind of busted at the moment, which is why its commented
+   out in the HTML side of things.
+   ============================================================ */
+
+/* ---------- DARK  ---------- */
+:root,
+[data-theme="dark"] {
+  --bg-gradient: linear-gradient(145deg, #0b1f2b 0%, #1d3b4c 30%, #3a2e4b 70%, #1e1a2b 100%);
+  --overlay-color: %23ffffff;
+  --overlay-opacity: 0.12;
+  --text-main: #ffffff;
+  --text-sub: rgba(255, 255, 255, 0.85);
+  --heading-gradient: linear-gradient(to right, #ffffff, #d9e2f0);
+  --btn-bg: rgba(255, 255, 255, 0.12);
+  --btn-bg-hover: rgba(255, 255, 255, 0.25);
+  --btn-border: rgba(255, 255, 255, 0.25);
+  --btn-border-hover: rgba(255, 255, 255, 0.6);
+  --btn-text: #ffffff;
+  --btn-active-bg: #ffffff;
+  --btn-active-text: #0b1f2b;
+  --menu-bg: rgba(20, 30, 42, 0.92);
+  --menu-border: rgba(255, 255, 255, 0.15);
+  --menu-item-text: #e0e7f0;
+  --menu-item-hover: rgba(255, 255, 255, 0.12);
+  --footer-bg: rgba(0, 0, 0, 0.35);
+  --footer-border: rgba(255, 255, 255, 0.1);
+  --footer-text: #e0e7f0;
+  --footer-link: #b3d9ff;
+  --footer-link-border: rgba(179, 217, 255, 0.5);
+  --text-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  --sub-text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  --png-shadow: 0 12px 18px rgba(0, 0, 0, 0.6);
+}
+
+/* ---------- LIGHT ---------- */
+[data-theme="light"] {
+  --bg-gradient: linear-gradient(145deg, #e8eef3 0%, #d4e0e8 30%, #e6dceb 70%, #f2eff5 100%);
+  --overlay-color: %230b1f2b;
+  --overlay-opacity: 0.07;
+  --text-main: #16222b;
+  --text-sub: rgba(22, 34, 43, 0.8);
+  --heading-gradient: linear-gradient(to right, #16222b, #3a2e4b);
+  --btn-bg: rgba(255, 255, 255, 0.55);
+  --btn-bg-hover: rgba(255, 255, 255, 0.85);
+  --btn-border: rgba(22, 34, 43, 0.2);
+  --btn-border-hover: rgba(22, 34, 43, 0.45);
+  --btn-text: #16222b;
+  --btn-active-bg: #16222b;
+  --btn-active-text: #ffffff;
+  --menu-bg: rgba(255, 255, 255, 0.95);
+  --menu-border: rgba(22, 34, 43, 0.12);
+  --menu-item-text: #16222b;
+  --menu-item-hover: rgba(22, 34, 43, 0.08);
+  --footer-bg: rgba(255, 255, 255, 0.45);
+  --footer-border: rgba(22, 34, 43, 0.1);
+  --footer-text: #16222b;
+  --footer-link: #1a5c99;
+  --footer-link-border: rgba(26, 92, 153, 0.4);
+  --text-shadow: 0 8px 20px rgba(255, 255, 255, 0.6);
+  --sub-text-shadow: 0 2px 8px rgba(255, 255, 255, 0.5);
+  --png-shadow: 0 12px 18px rgba(22, 34, 43, 0.2);
+}
+
+/* ---------- OCEAN ---------- */
+[data-theme="ocean"] {
+  --bg-gradient: linear-gradient(145deg, #021b2b 0%, #04384d 35%, #065a6e 70%, #012a3a 100%);
+  --overlay-color: %23ffffff;
+  --overlay-opacity: 0.14;
+  --text-main: #eafaff;
+  --text-sub: rgba(234, 250, 255, 0.85);
+  --heading-gradient: linear-gradient(to right, #eafaff, #8fd8e8);
+  --btn-bg: rgba(143, 216, 232, 0.14);
+  --btn-bg-hover: rgba(143, 216, 232, 0.28);
+  --btn-border: rgba(143, 216, 232, 0.3);
+  --btn-border-hover: rgba(143, 216, 232, 0.6);
+  --btn-text: #eafaff;
+  --btn-active-bg: #8fd8e8;
+  --btn-active-text: #021b2b;
+  --menu-bg: rgba(2, 27, 43, 0.94);
+  --menu-border: rgba(143, 216, 232, 0.2);
+  --menu-item-text: #eafaff;
+  --menu-item-hover: rgba(143, 216, 232, 0.15);
+  --footer-bg: rgba(0, 0, 0, 0.4);
+  --footer-border: rgba(143, 216, 232, 0.15);
+  --footer-text: #eafaff;
+  --footer-link: #8fd8e8;
+  --footer-link-border: rgba(143, 216, 232, 0.45);
+  --text-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+  --sub-text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  --png-shadow: 0 12px 18px rgba(0, 0, 0, 0.65);
+}
+
+/* ---------- SUNSET ---------- */
+[data-theme="sunset"] {
+  --bg-gradient: linear-gradient(145deg, #2b0b1f 0%, #4c1d3b 30%, #7a2e4b 60%, #1e1a2b 100%);
+  --overlay-color: %23ffffff;
+  --overlay-opacity: 0.12;
+  --text-main: #fff4f0;
+  --text-sub: rgba(255, 244, 240, 0.85);
+  --heading-gradient: linear-gradient(to right, #fff4f0, #ffb8a3);
+  --btn-bg: rgba(255, 184, 163, 0.14);
+  --btn-bg-hover: rgba(255, 184, 163, 0.28);
+  --btn-border: rgba(255, 184, 163, 0.3);
+  --btn-border-hover: rgba(255, 184, 163, 0.6);
+  --btn-text: #fff4f0;
+  --btn-active-bg: #ffb8a3;
+  --btn-active-text: #2b0b1f;
+  --menu-bg: rgba(43, 11, 31, 0.94);
+  --menu-border: rgba(255, 184, 163, 0.2);
+  --menu-item-text: #fff4f0;
+  --menu-item-hover: rgba(255, 184, 163, 0.15);
+  --footer-bg: rgba(0, 0, 0, 0.4);
+  --footer-border: rgba(255, 184, 163, 0.15);
+  --footer-text: #fff4f0;
+  --footer-link: #ffb8a3;
+  --footer-link-border: rgba(255, 184, 163, 0.45);
+  --text-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+  --sub-text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  --png-shadow: 0 12px 18px rgba(0, 0, 0, 0.65);
+}
+
+/* ---------- FRUTIGER AERO ---------- */
+[data-theme="aero"] {
+  --bg-gradient: linear-gradient(160deg,
+    #6ec6f0 0%,
+    #8fd9e8 22%,
+    #a8e6cf 55%,
+    #c9f0d8 78%,
+    #e8f9e4 100%);
+  --overlay-color: %23ffffff;
+  --overlay-opacity: 0.28;                 
+  --text-main: #0a2e3f;
+  --text-sub: rgba(10, 46, 63, 0.82);
+  --heading-gradient: linear-gradient(to right, #0a2e3f, #1d7a5c);
+  --btn-bg: rgba(255, 255, 255, 0.55);
+  --btn-bg-hover: rgba(255, 255, 255, 0.85);
+  --btn-border: rgba(255, 255, 255, 0.85);
+  --btn-border-hover: #ffffff;
+  --btn-text: #0a2e3f;
+  --btn-active-bg: #ffffff;
+  --btn-active-text: #0a6e8c;
+  --menu-bg: rgba(255, 255, 255, 0.9);
+  --menu-border: rgba(255, 255, 255, 0.95);
+  --menu-item-text: #0a2e3f;
+  --menu-item-hover: rgba(110, 198, 240, 0.25);
+  --footer-bg: rgba(255, 255, 255, 0.55);
+  --footer-border: rgba(255, 255, 255, 0.7);
+  --footer-text: #0a2e3f;
+  --footer-link: #0a6e8c;
+  --footer-link-border: rgba(10, 110, 140, 0.45);
+  --text-shadow: 0 8px 20px rgba(255, 255, 255, 0.75);
+  --sub-text-shadow: 0 2px 8px rgba(255, 255, 255, 0.7);
+  --png-shadow: 0 12px 24px rgba(10, 110, 140, 0.35);
+}
+
+/* ====== body, background ect ========= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  position: relative;
+  overflow-x: hidden;
+  transition: background 0.5s ease;
+}
+
+/* ===== scrolling overlay ====== */
+
+.bg-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  background-image: url('img/ps1anglewhitespaced.svg');
+  background-repeat: repeat;
+  background-size: 160px 160px;
+  background-position: 0 0;
+  animation: scrollControllers 28s linear infinite;
+  mix-blend-mode: overlay;
+  transition: opacity 0.2s ease;
+}
+
+@keyframes scrollControllers {
+  0%   { background-position: 0 0; }
+  100% { background-position: 320px 320px; }
+}
+
+/* ======= content wrapper ===== */
+
+.content-wrapper {
+  position: relative;
+  z-index: 10;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 0 0 0;
+}
+
+/* =========== top navigation ========= */
+
+.top-nav {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0.75rem 2rem 0 2rem;
+  gap: 1rem;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-logo img {
+  width: 32px;
+  height: 32px;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.5));
+  transition: transform 0.2s ease;
+}
+
+.nav-logo img:hover {
+  transform: scale(1.1);
+}
+
+.nav-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+/* ---------- shared dropdown styling ---------- */
+
+.nav-dropdown .dropdown-toggle {
+  background: var(--btn-bg);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid var(--btn-border);
+  color: var(--btn-text);
+  font-weight: 600;
+  padding: 0.45rem 1.1rem;
+  border-radius: 40px;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  letter-spacing: 0.02em;
+}
+
+.nav-dropdown .dropdown-toggle:hover,
+.nav-dropdown .dropdown-toggle:focus {
+  background: var(--btn-bg-hover);
+  border-color: var(--btn-border-hover);
+  color: var(--btn-text);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+}
+
+.nav-dropdown .dropdown-toggle::after {
+  margin-left: 0.5rem;
+  vertical-align: 0.15em;
+}
+
+.nav-dropdown .dropdown-menu {
+  min-width: 150px;
+  border-radius: 16px;
+  border: 1px solid var(--menu-border);
+  background: var(--menu-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+  padding: 0.4rem;
+  margin-top: 0.4rem;
+}
+
+.nav-dropdown .dropdown-item {
+  color: var(--menu-item-text);
+  border-radius: 12px;
+  padding: 0.5rem 1rem;
+  font-size: 0.95rem;
+  transition: all 0.15s ease;
+}
+
+.nav-dropdown .dropdown-item:hover {
+  background: var(--menu-item-hover);
+  color: var(--menu-item-text);
+}
+
+.nav-dropdown .dropdown-item.active,
+.nav-dropdown .dropdown-item:active {
+  background: var(--btn-active-bg);
+  color: var(--btn-active-text);
+  font-weight: 700;
+}
+
+/* =========== Main Content - SVG and beeeg page header ======= */
+
+.hero-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  min-height: 60vh;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+}
+
+.png-side {
+  flex: 1 1 240px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.5rem;
+}
+
+.png-side img {
+  max-width: 100%;
+  height: auto;
+  width: 240px;
+  filter: drop-shadow(var(--png-shadow));
+  transition: transform 0.25s ease;
+}
+
+.png-side img:hover {
+  transform: scale(1.02);
+}
+
+.header-side {
+  flex: 1 1 300px;
+  text-align: left;
+  color: var(--text-main);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.header-side h1 {
+  font-size: clamp(2.8rem, 8vw, 5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-shadow: var(--text-shadow);
+  background: var(--heading-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 0.75rem;
+  transition: background 0.5s ease;
+}
+
+.header-side p {
+  font-size: 1.25rem;
+  color: var(--text-sub);
+  opacity: 0.95;
+  text-shadow: var(--sub-text-shadow);
+  max-width: 500px;
+  transition: color 0.5s ease;
+}
+
+/* ========= footer ======== */
+
+footer {
+  position: relative;
+  z-index: 20;
+  margin-top: auto;
+  background: var(--footer-bg);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: var(--footer-text);
+  text-align: center;
+  padding: 1.5rem 1rem;
+  border-top: 1px solid var(--footer-border);
+  font-size: 1rem;
+  transition: background 0.5s ease, color 0.5s ease;
+}
+
+footer a {
+  color: var(--footer-link);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+  border-bottom: 1px dotted var(--footer-link-border);
+}
+
+footer a:hover {
+  color: var(--footer-text);
+  border-bottom-color: var(--footer-text);
+}
+
+/* ========== be responsive and responsible (for mobile browsing working) ======= */
+
+@media (max-width: 768px) {
+  .top-nav {
+    padding: 0.65rem 1.25rem 0 1.25rem;
+  }
+
+  .nav-logo img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .nav-dropdown .dropdown-toggle {
+    padding: 0.4rem 0.9rem;
+    font-size: 0.88rem;
+  }
+
+  .hero-row {
+    flex-direction: column;
+    text-align: center;
+    min-height: auto;
+    padding: 2rem 1.25rem;
+    gap: 1.8rem;
+  }
+
+  .png-side img {
+    width: 180px;
+  }
+
+  .header-side {
+    text-align: center;
+  }
+
+  .header-side p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  footer {
+    padding: 1.25rem 1rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-controls {
+    gap: 0.4rem;
+  }
+
+  .nav-dropdown .dropdown-toggle {
+    padding: 0.35rem 0.75rem;
+    font-size: 0.8rem;
+  }
+
+  .png-side img {
+    width: 140px;
+  }
+
+  .header-side h1 {
+    font-size: 2.2rem;
+  }
+
+  .header-side p {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 1400px) {
+  .hero-row {
+    max-width: 1300px;
+  }
+}

@@ -1,106 +1,155 @@
-<!doctype html>
-<html class="h-100">
-
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>DuckStation: Fast PS1 Emulator</title>
-	<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon32.png">
-	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
-		integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
-	<link href="/styles.css" rel="stylesheet" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+  <title>DuckStation</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
 </head>
+<body>
+  <!-- scrolling overlay -->
+  <div class="bg-overlay" aria-hidden="true"></div>
 
-<body class="h-100">
-	<div class="wrapper d-flex flex-column">
-		<header class="header" data-block="header">
-			<nav class="navbar navbar-expand-md fixed-top w-100">
-				<div class="container px-lg-5">
-					<img class="navbar-brand me-lg-5" src="/assets/img/duck_head.svg" alt="DuckStation">
-					<div class="collapse navbar-collapse order-3 order-md-0" id="navbarSupportedContent">
-						<ul class="navbar-nav">
-							<li class="nav-item">
-								<a class="nav-link active" aria-current="page" href="/index.html">
-									<span data-text="home">Home</span>
-									<i class="bi bi-house-door"></i>
-								</a>
-							</li>
-							<li class="nav-item dropdown">
-								<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-									aria-expanded="false">
-									<span data-text="download">Download</span>&nbsp;
-									<i class="bi bi-arrow-down-circle"></i>
-								</a>
-								<ul class="dropdown-menu bg-transparent  border-white">
-									<li><a class="dropdown-item" href="/windl.html">Windows</a></li>
-									<li><a class="dropdown-item" target="_blank"
-											href="https://play.google.com/store/apps/details?id=com.github.stenzek.duckstation&hl=en_AU&gl=US">Android</a>
-									</li>
-								</ul>
-							</li>
-							<!-- <li class="nav-item"><a class="nav-link" href="https://www.duckstation.org/wiki/Main_Page">Wiki <i
-										class="bi bi-book-half"></i></a>
-							</li> -->
-						</ul>
-					</div>
-					<div class="d-flex gap-20">
-						<div class="dropdown" id="lang-switcher">
-							<button class="btn btn-outline-light dropdown-toggle" type="button" data-bs-toggle="dropdown">
-								<span class="bi bi-globe"></span>&nbsp;
-								<span data-text="lang">Lang</span>
-							</button>
-							<ul class="dropdown-menu dropdown-menu-end dropdown-menu-lg-start bg-transparent border border-white">
-								<li><button class="dropdown-item">English</button></li>
-								<li><button class="dropdown-item">日本語</button></li>
-								<li><button class="dropdown-item">Português</button></li>
-								<li><button class="dropdown-item">Русский</button></li>
-							</ul>
-						</div>
-						<button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-							data-bs-target="#navbarSupportedContent">
-							<span class="navbar-toggler-icon"></span>
-						</button>
-					</div>
-				</div>
-			</nav>
-		</header>
-		<main class="main d-flex align-items-center" data-block="index-main">
-			<div class="container">
-				<div class="promo d-flex flex-column flex-md-row justify-content-center align-items-center my-5 gap-20">
-					<img class="promo__img ratio ratio-1x1" src="/assets/img/duck.svg" alt="duckstation_logo">
-					<div class="text-center promo__text">
-						<h1 class="promo__header text-white fw-bold">DuckStation</h1>
-						<hr class="mx-auto w-85" />
-						<div class="promo__descr text-white-75 text-light">
-							<p data-text="descr_1">DuckStation is a PS1 Emulator aiming for the best accuracy and game support.</p>
-							<p data-text="descr_2" class="mb-5">Download DuckStation current version:</p>
-						</div>
-						<div class="d-flex flex-wrap justify-content-center gap-10">
-							<a class="btn btn-outline-light btn-xl" role="button" href="/windl.html">Windows</a>
-							<a class="btn btn-outline-light btn-xl" target="_blank" role="button"
-								href="https://play.google.com/store/apps/details?id=com.github.stenzek.duckstation&hl=en_AU&gl=US">Android</a>
-							<a data-text="platforms" class="btn btn-outline-light btn-xl" target="_blank" role="button"
-								href="https://github.com/stenzek/duckstation/releases">Other Platforms</a>
-						</div>
-					</div>
-				</div>
-			</div>
-		</main>
-		<footer class="footer text-center text-white p-2" data-block="footer">
-			© 2022 Copyright:
-			<a class="text-white" href="https://github.com/kin37ik" target="_blank">
-				Kin37ik.
-			</a>
-			&nbsp;
-			<span data-text="made_for">Made for</span>
-			DuckStation.org
-		</footer>
-	</div>
-	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-		integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous">
-		</script>
-	<script src="/translation.js"></script>
+  <!-- main content wrapper -->
+  <div class="content-wrapper">
+    <!-- top nav: logo left, dropdowns right -->
+    <div class="top-nav">
+      <!-- small logo -->
+      <div class="nav-logo">
+        <img src="img/duck_head.svg"
+             alt="Dummy logo PNG"
+             width="32"
+             height="32">
+      </div>
+
+      <!-- theme + language controls -->
+      <div class="nav-controls">
+        <!-- theme dropdown -->
+        <div class="dropdown nav-dropdown">
+          <button class="btn dropdown-toggle" type="button" id="themeDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+            <span id="current-theme-label">Dark</span>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="themeDropdown">
+            <li><button class="dropdown-item active" type="button" data-theme="dark">Dark</button></li>
+            <!--<li><button class="dropdown-item" type="button" data-theme="light">Light</button></li> -->
+            <li><button class="dropdown-item" type="button" data-theme="ocean">Ocean</button></li>
+            <li><button class="dropdown-item" type="button" data-theme="sunset">Sunset</button></li>
+            <li><button class="dropdown-item" type="button" data-theme="aero">FrAe</button></li>
+          </ul>
+        </div>
+
+        <!-- language dropdown -->
+        <div class="dropdown nav-dropdown">
+          <button class="btn dropdown-toggle" type="button" id="langDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+            <span id="current-lang-label">English</span>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="langDropdown">
+            <li><button class="dropdown-item active" type="button" data-lang="en">English</button></li>
+            <li><button class="dropdown-item" type="button" data-lang="es">Español</button></li>
+            <li><button class="dropdown-item" type="button" data-lang="fr">Français</button></li>
+            <li><button class="dropdown-item" type="button" data-lang="de">Deutsch</button></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- PNG left · header right -->
+    <div class="hero-row">
+      <div class="png-side">
+        <img src="img/duck.svg"
+             alt="Game controller PNG"
+             width="240"
+             class="img-fluid">
+      </div>
+
+      <div class="header-side">
+        <h1 id="main-heading">DuckStation</h1>
+        <p id="sub-heading">The #1 PlayStation Emulator</p>
+      </div>
+    </div>
+
+    <!-- footer -->
+    <footer>
+      <span>Thought up for <strong>duckstation.org</strong> · </span>
+      <a href="https://github.com/yourusername/placeholder-repo" target="_blank" rel="noopener noreferrer">GitHub repo</a>
+      <span> (dummy link)</span>
+    </footer>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- language & theme script -->
+  <script>
+    (function() {
+      /* ============ Languages ============ */
+      const translations = {
+        en: { heading: 'DuckStation', subheading: 'The #1 PlayStation Emulator', footerThought: 'Thought up for <strong>duckstation.org</strong> · ', langLabel: 'English' },
+        es: { heading: 'A jugar.', subheading: 'Juega sin límites — donde quieras.', footerThought: 'Idea de <strong>Alex Rivera</strong> · ', langLabel: 'Español' },
+        fr: { heading: 'À vous de jouer.', subheading: 'Jouez sans limites — où que vous soyez.', footerThought: 'Idée de <strong>Alex Rivera</strong> · ', langLabel: 'Français' },
+        de: { heading: 'Spiel los.', subheading: 'Spiele ohne Grenzen — wo immer du bist.', footerThought: 'Erdacht von <strong>Alex Rivera</strong> · ', langLabel: 'Deutsch' }
+      };
+
+      const headingEl = document.getElementById('main-heading');
+      const subHeadingEl = document.getElementById('sub-heading');
+      const footerSpan = document.querySelector('footer span:first-child');
+      const langLabel = document.getElementById('current-lang-label');
+      const langItems = document.querySelectorAll('.nav-dropdown .dropdown-item[data-lang]');
+
+      function setLanguage(lang) {
+        if (!translations[lang]) return;
+        const t = translations[lang];
+        headingEl.textContent = t.heading;
+        subHeadingEl.textContent = t.subheading;
+        if (footerSpan) footerSpan.innerHTML = t.footerThought;
+        if (langLabel) langLabel.textContent = t.langLabel;
+        langItems.forEach(item => item.classList.toggle('active', item.dataset.lang === lang));
+        document.documentElement.lang = lang;
+		  try {localStorage.setItem('lang', lang); } catch (e) {}
+      }
+
+      langItems.forEach(item => {
+        item.addEventListener('click', e => setLanguage(e.currentTarget.dataset.lang));
+      });
+
+		let savedLang = 'en';
+		try { savedLang = localStorage.getItem('lang') || 'en'; } catch (e) {}
+      setLanguage(savedLang);
+
+      /* ============ Themes ============ */
+      const themeLabels = {
+        dark: 'Dark',
+        light: 'Light',
+        ocean: 'Ocean',
+        sunset: 'Sunset',
+        aero: 'FrAe'
+      };
+      const themeItems = document.querySelectorAll('.nav-dropdown .dropdown-item[data-theme]');
+      const themeLabelEl = document.getElementById('current-theme-label');
+
+      function setTheme(theme) {
+        if (!themeLabels[theme]) return;
+        document.documentElement.setAttribute('data-theme', theme);
+        if (themeLabelEl) themeLabelEl.textContent = themeLabels[theme];
+        themeItems.forEach(item => item.classList.toggle('active', item.dataset.theme === theme));
+		  try { localStorage.setItem('theme', theme); } catch (e) {}
+      }
+
+      themeItems.forEach(item => {
+        item.addEventListener('click', e => setTheme(e.currentTarget.dataset.theme));
+      });
+
+      // initialize from default
+      //setTheme('FrAe');
+		let savedTheme = 'FrAe';
+		try { savedTheme = localStorage.getItem('theme') || 'dark'; } catch (e) {}
+		setTheme(savedTheme);
+	})();
+  </script>
 </body>
-
 </html>
